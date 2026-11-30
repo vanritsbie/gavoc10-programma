@@ -16,7 +16,8 @@ CLUB_ID = "CKM10Y4"
 URL = f"https://api.nevobo.nl/export/vereniging/{CLUB_ID}/programma.rss"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/xml, text/xml, */*"
 }
 
 def clean_text(value):
