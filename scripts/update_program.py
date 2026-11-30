@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "programma.json"
 
-CLUB_ID = "CKM10Y"
+CLUB_ID = "CKM10Y4"
 URL = f"https://api.nevobo.nl/export/vereniging/{CLUB_ID}/programma.rss"
 
 HEADERS = {
