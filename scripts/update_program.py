@@ -97,7 +97,7 @@ def main():
 
     xml = ET.fromstring(response.content)
 
-     matches = []
+    matches = []
 
     for item in xml.findall(".//item"):
         title = clean_text(
