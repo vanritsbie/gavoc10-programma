@@ -97,7 +97,7 @@ def main():
 
     xml = ET.fromstring(response.content)
 
-    matches = []
+     = []
 
     for item in xml.findall(".//item"):
         title = clean_text(
@@ -114,8 +114,8 @@ def main():
 
         home, away = split_teams(title)
 
-        # Alleen wedstrijden waarbij GAVOC'10 betrokken is
-        if "gavoc" not in title.lower():
+        # Alleen thuiswedstrijden van GAVOC'10
+        if "gavoc" not in home.lower():
             continue
 
         if dt is None:
