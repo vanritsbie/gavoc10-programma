@@ -1,0 +1,491 @@
+{
+  "updated": "2026-11-30T09:50:44.033043+01:00",
+  "matches": [
+    {
+      "title": "30 nov 18:45: Dunamis JC 1 - Gavoc'10 XC 1",
+      "description": "Wedstrijd: 7000XC2H1 CD, Datum: maandag 30 november, 18:45, Speellocatie: Frankenhal, Frankische Driehoek 4, 5052BL  Goirle",
+      "date": "Mon, 30 Nov 2026 18:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1967050"
+    },
+    {
+      "title": "1 dec 21:00: Spivo HS 1 - Gavoc'10 HS 1",
+      "description": "Wedstrijd: 7000HPB   DI, Datum: dinsdag 1 december, 21:00, Speellocatie: Den Oert, J. Witteveenlaan 1, 3201LX  Spijkenisse",
+      "date": "Tue, 01 Dec 2026 21:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047903"
+    },
+    {
+      "title": "5 dec 15:00: VV-VAT HS 2 - Gavoc'10 HS 3",
+      "description": "Wedstrijd: 7000H3D   GH, Datum: zaterdag 5 december, 15:00, Speellocatie: MFC Kloosterhof, Huijbergseweg 3, 4631GC  Hoogerheide",
+      "date": "Sat, 05 Dec 2026 15:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985459"
+    },
+    {
+      "title": "9 dec 19:30: Gavoc'10 DS 2 - Ardito DS 1",
+      "description": "Wedstrijd: 7000D2G   IC, Datum: woensdag 9 december, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 09 Dec 2026 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981366"
+    },
+    {
+      "title": "12 dec 14:00: Gavoc'10 DS 1 - AVC '87 DS 1",
+      "description": "Wedstrijd: 7000D1D   IC, Datum: zaterdag 12 december, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980026"
+    },
+    {
+      "title": "Vervallen: 12 dec 14:00: Gavoc'10 HS 3 - VOKO HS 5",
+      "description": "Vervallen wedstrijd: 7000H3D   HD, Datum: zaterdag 12 december, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985473"
+    },
+    {
+      "title": "12 dec 14:00: Gavoc'10 XC 1 - Dunamis JC 1",
+      "description": "Wedstrijd: 7000XC2H1 DC, Datum: zaterdag 12 december, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1967077"
+    },
+    {
+      "title": "12 dec 15:45: Gavoc'10 DS 3 - Cegelec ZUVO DS 2",
+      "description": "Wedstrijd: 7000D3E   IC, Datum: zaterdag 12 december, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 15:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982692"
+    },
+    {
+      "title": "12 dec 15:45: Gavoc'10 HS 2 - Dunamis HS 2",
+      "description": "Wedstrijd: 7000H1E   HD, Datum: zaterdag 12 december, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 15:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984341"
+    },
+    {
+      "title": "12 dec 15:45: Gavoc'10 JC 1 - Forza Schouwen-Duiveland XC 1",
+      "description": "Wedstrijd: 7000XC4A1 BA, Datum: zaterdag 12 december, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 15:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1966583"
+    },
+    {
+      "title": "12 dec 17:30: Gavoc'10 DS 4 - Spivo DS 5",
+      "description": "Wedstrijd: 7000D4B   HD, Datum: zaterdag 12 december, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 17:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983378"
+    },
+    {
+      "title": "12 dec 17:30: Gavoc'10 HS 1 - Next Volley Dordrecht HS 5",
+      "description": "Wedstrijd: 7000HPB   IC, Datum: zaterdag 12 december, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 12 Dec 2026 17:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047893"
+    },
+    {
+      "title": "18 dec 19:30: Move4U DS 6 - Gavoc'10 DS 4",
+      "description": "Wedstrijd: 7000D4B   EH, Datum: vrijdag 18 december, 19:30, Speellocatie: Sporthal Holy, Korhoenlaan 6, 3136ST  Vlaardingen",
+      "date": "Fri, 18 Dec 2026 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983272"
+    },
+    {
+      "title": "19 dec 14:00: Gavoc'10 HS 3 - Ledûb Volleybal HS 4",
+      "description": "Wedstrijd: 7000BH3C  02, Datum: zaterdag 19 december, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 19 Dec 2026 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2083639"
+    },
+    {
+      "title": "19 dec 14:00: De Burgst Breda DS 2 - Gavoc'10 DS 1",
+      "description": "Wedstrijd: 7000D1D   FI, Datum: zaterdag 19 december, 14:00, Speellocatie: Sportcentrum Breda, Bijster 1, 4817HX  Breda",
+      "date": "Sat, 19 Dec 2026 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1979914"
+    },
+    {
+      "title": "6 jan 19:30: Gavoc'10 DS 1 - Condor DS 1",
+      "description": "Wedstrijd: 7000D1D   IE, Datum: woensdag 6 januari, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 06 Jan 2027 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980037"
+    },
+    {
+      "title": "14 jan 20:15: Udenhout DS 1 - Gavoc'10 DS 1",
+      "description": "Wedstrijd: 7000D1D   AI, Datum: donderdag 14 januari, 20:15, Speellocatie: Roomley, Groenvelde 20, 5071AJ  Udenhout",
+      "date": "Thu, 14 Jan 2027 20:15:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1979684"
+    },
+    {
+      "title": "15 jan 21:30: OKK '70 DS 6 - Gavoc'10 DS 4",
+      "description": "Wedstrijd: 7000D4B   BH, Datum: vrijdag 15 januari, 21:30, Speellocatie: De Wielewaal, Cornelisweer 2, 3371PH  Hardinxveld-Giessendam",
+      "date": "Fri, 15 Jan 2027 21:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983161"
+    },
+    {
+      "title": "16 jan 13:30: Westphal Kozijnen CSS DS 1 - Gavoc'10 DS 2",
+      "description": "Wedstrijd: 7000D2G   AI, Datum: zaterdag 16 januari, 13:30, Speellocatie: Den Butter, Hannie Schaftlaan 20, 5122LH  Rijen",
+      "date": "Sat, 16 Jan 2027 13:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981028"
+    },
+    {
+      "title": "16 jan 15:00: Savok DS 2 - Gavoc'10 DS 3",
+      "description": "Wedstrijd: 7000D3E   AI, Datum: zaterdag 16 januari, 15:00, Speellocatie: MFC De Statie, Canadalaan 2 e, 4551AL  Sas van Gent",
+      "date": "Sat, 16 Jan 2027 15:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982365"
+    },
+    {
+      "title": "16 jan 15:15: AVC '87 HS 3 - Gavoc'10 HS 3",
+      "description": "Wedstrijd: 7000H3D   BH, Datum: zaterdag 16 januari, 15:15, Speellocatie: Meulvliet, Zoekweg 8, 4691HT  Tholen",
+      "date": "Sat, 16 Jan 2027 15:15:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985287"
+    },
+    {
+      "title": "16 jan 16:30: Hajraa HS 3 - Gavoc'10 HS 2",
+      "description": "Wedstrijd: 7000H1E   BH, Datum: zaterdag 16 januari, 16:30, Speellocatie: TU Studentenspc hal 1, Onze Lieve Vrouwestraat 1, 5612AW  Eindhoven",
+      "date": "Sat, 16 Jan 2027 16:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984102"
+    },
+    {
+      "title": "23 jan 15:45: RVC/Libanon '50 HS 2 - Gavoc'10 HS 1",
+      "description": "Wedstrijd: 7000HPB   AI, Datum: zaterdag 23 januari, 15:45, Speellocatie: Sportcentrum Kralingen, Slaak 15, 3061CR  Rotterdam",
+      "date": "Sat, 23 Jan 2027 15:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047899"
+    },
+    {
+      "title": "23 jan 16:30: VV-VAT HS 2 - Gavoc'10 HS 3",
+      "description": "Wedstrijd: 7000H3D   GH-1, Datum: zaterdag 23 januari, 16:30, Speellocatie: MFC Kloosterhof, Huijbergseweg 3, 4631GC  Hoogerheide",
+      "date": "Sat, 23 Jan 2027 16:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2031956"
+    },
+    {
+      "title": "23 jan 17:15: AVC '87 DS 1 - Gavoc'10 DS 1",
+      "description": "Wedstrijd: 7000D1D   CI, Datum: zaterdag 23 januari, 17:15, Speellocatie: Meulvliet, Zoekweg 8, 4691HT  Tholen",
+      "date": "Sat, 23 Jan 2027 17:15:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1979776"
+    },
+    {
+      "title": "23 jan 19:00: De Moriaan Symmachia Roosendaal HS 3 - Gavoc'10 HS 2",
+      "description": "Wedstrijd: 7000H1E   IH, Datum: zaterdag 23 januari, 19:00, Speellocatie: D'n Dijck, Platinadijk 27, 4706LK  Roosendaal",
+      "date": "Sat, 23 Jan 2027 19:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984394"
+    },
+    {
+      "title": "26 jan 20:00: Condor HS 2 - Gavoc'10 HS 2",
+      "description": "Wedstrijd: 7000H1E   EH, Datum: dinsdag 26 januari, 20:00, Speellocatie: De Werft, Huygenstraat 73, 5171EP  Kaatsheuvel",
+      "date": "Tue, 26 Jan 2027 20:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984233"
+    },
+    {
+      "title": "29 jan 20:30: HWVV HS 1 - Gavoc'10 HS 1",
+      "description": "Wedstrijd: 7000HPB   JI, Datum: vrijdag 29 januari, 20:30, Speellocatie: De Schenkel, Schenkeltje 7 B, 3295KK  's-Gravendeel",
+      "date": "Fri, 29 Jan 2027 20:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047898"
+    },
+    {
+      "title": "30 jan 13:45: Atak'55 DS 3 - Gavoc'10 DS 2",
+      "description": "Wedstrijd: 7000D2G   JI, Datum: zaterdag 30 januari, 13:45, Speellocatie: Sportcentrum Waspik, Wilhelminastraat 2, 5165TJ  Waspik",
+      "date": "Sat, 30 Jan 2027 13:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2032461"
+    },
+    {
+      "title": "30 jan 15:45: Gavoc'10 HS 3 - Bok HS 1",
+      "description": "Wedstrijd: 7000H3D   HI-1, Datum: zaterdag 30 januari, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 30 Jan 2027 15:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2031957"
+    },
+    {
+      "title": "30 jan 17:00: YVC DS 2 - Gavoc'10 DS 3",
+      "description": "Wedstrijd: 7000D3E   JI, Datum: zaterdag 30 januari, 17:00, Speellocatie: De Eenhoorn, Baljuw Veltersweg 15, 4501AV  Oostburg",
+      "date": "Sat, 30 Jan 2027 17:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982739"
+    },
+    {
+      "title": "30 jan 17:30: Gavoc'10 DS 4 - Volley Zuid DS 9",
+      "description": "Wedstrijd: 7000D4B   HA, Datum: zaterdag 30 januari, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 30 Jan 2027 17:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983361"
+    },
+    {
+      "title": "30 jan 17:30: Gavoc'10 HS 2 - Next Volley Dordrecht HS 6",
+      "description": "Wedstrijd: 7000H1E   HA, Datum: zaterdag 30 januari, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 30 Jan 2027 17:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984327"
+    },
+    {
+      "title": "30 jan 19:00: YVC DS 1 - Gavoc'10 DS 1",
+      "description": "Wedstrijd: 7000D1D   JI, Datum: zaterdag 30 januari, 19:00, Speellocatie: De Eenhoorn, Baljuw Veltersweg 15, 4501AV  Oostburg",
+      "date": "Sat, 30 Jan 2027 19:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980093"
+    },
+    {
+      "title": "3 feb 19:30: Gavoc'10 DS 3 - Mytilus DS 3",
+      "description": "Wedstrijd: 7000D3E   IE, Datum: woensdag 3 februari, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 03 Feb 2027 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982700"
+    },
+    {
+      "title": "9 feb 19:30: Switch'89 DS 2 - Gavoc'10 DS 4",
+      "description": "Wedstrijd: 7000D4B   IH, Datum: dinsdag 9 februari, 19:30, Speellocatie: Walburghal, Beneluxlaan 60, 3332EB  Zwijndrecht",
+      "date": "Tue, 09 Feb 2027 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983426"
+    },
+    {
+      "title": "10 feb 19:30: Gavoc'10 DS 2 - De Moriaan Symmachia Roosendaal DS 4",
+      "description": "Wedstrijd: 7000D2G   IH, Datum: woensdag 10 februari, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 10 Feb 2027 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981393"
+    },
+    {
+      "title": "13 feb 16:00: Bok HS 1 - Gavoc'10 HS 3",
+      "description": "Wedstrijd: 7000H3D   IH, Datum: zaterdag 13 februari, 16:00, Speellocatie: De Bloesem, Vroonlandseweg 45, 4421BW  Kapelle",
+      "date": "Sat, 13 Feb 2027 16:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985520"
+    },
+    {
+      "title": "13 feb 18:30: Gavoc'10 DS 1 - De Moriaan Symmachia Roosendaal DS 3",
+      "description": "Wedstrijd: 7000D1D   IH, Datum: zaterdag 13 februari, 18:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 13 Feb 2027 18:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980051"
+    },
+    {
+      "title": "13 feb 18:30: Gavoc'10 DS 3 - De Moriaan Symmachia Roosendaal DS 5",
+      "description": "Wedstrijd: 7000D3E   IH, Datum: zaterdag 13 februari, 18:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 13 Feb 2027 18:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982712"
+    },
+    {
+      "title": "13 feb 18:30: Gavoc'10 HS 1 - Switch'89 HS 1",
+      "description": "Wedstrijd: 7000HPB   IH, Datum: zaterdag 13 februari, 18:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 13 Feb 2027 18:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047902"
+    },
+    {
+      "title": "17 feb 19:30: Gavoc'10 DS 4 - Switch'89 DS 2",
+      "description": "Wedstrijd: 7000D4B   HI, Datum: woensdag 17 februari, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 17 Feb 2027 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983395"
+    },
+    {
+      "title": "27 feb 14:00: De Burgst Breda DS 4 - Gavoc'10 DS 2",
+      "description": "Wedstrijd: 7000D2G   GI, Datum: zaterdag 27 februari, 14:00, Speellocatie: Sportcentrum Breda, Bijster 1, 4817HX  Breda",
+      "date": "Sat, 27 Feb 2027 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981302"
+    },
+    {
+      "title": "27 feb 14:45: Sliedrecht Sport HS 6 - Gavoc'10 HS 1",
+      "description": "Wedstrijd: 7000HPB   GI, Datum: zaterdag 27 februari, 14:45, Speellocatie: De Basis, Benedenveer 3, 3363AW  Sliedrecht",
+      "date": "Sat, 27 Feb 2027 14:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047891"
+    },
+    {
+      "title": "27 feb 16:30: VV-VAT DS 1 - Gavoc'10 DS 1",
+      "description": "Wedstrijd: 7000D1D   GI, Datum: zaterdag 27 februari, 16:30, Speellocatie: MFC Kloosterhof, Huijbergseweg 3, 4631GC  Hoogerheide",
+      "date": "Sat, 27 Feb 2027 16:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1979963"
+    },
+    {
+      "title": "27 feb 17:30: Spivo DS 5 - Gavoc'10 DS 4",
+      "description": "Wedstrijd: 7000D4B   DH-1, Datum: zaterdag 27 februari, 17:30, Speellocatie: Den Oert, J. Witteveenlaan 1, 3201LX  Spijkenisse",
+      "date": "Sat, 27 Feb 2027 17:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2041599"
+    },
+    {
+      "title": "27 feb 18:15: Atak'55 HS 5 - Gavoc'10 HS 2",
+      "description": "Wedstrijd: 7000H1E   JH, Datum: zaterdag 27 februari, 18:15, Speellocatie: Sportcentrum Waspik, Wilhelminastraat 2, 5165TJ  Waspik",
+      "date": "Sat, 27 Feb 2027 18:15:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984419"
+    },
+    {
+      "title": "6 mrt 14:00: Mytilus DS 2 - Gavoc'10 DS 2",
+      "description": "Wedstrijd: 7000D2G   EI, Datum: zaterdag 6 maart, 14:00, Speellocatie: Omnium, Zwembadweg 1 -5, 4463AB  Goes",
+      "date": "Sat, 06 Mar 2027 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981211"
+    },
+    {
+      "title": "6 mrt 16:00: Mytilus DS 3 - Gavoc'10 DS 3",
+      "description": "Wedstrijd: 7000D3E   EI, Datum: zaterdag 6 maart, 16:00, Speellocatie: Omnium, Zwembadweg 1 -5, 4463AB  Goes",
+      "date": "Sat, 06 Mar 2027 16:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982541"
+    },
+    {
+      "title": "10 mrt 19:30: Gavoc'10 DS 2 - ROWI DS 1",
+      "description": "Wedstrijd: 7000D2G   IF, Datum: woensdag 10 maart, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 10 Mar 2027 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981382"
+    },
+    {
+      "title": "13 mrt 12:30: Gavoc'10 DS 1 - De Burgst Breda DS 2",
+      "description": "Wedstrijd: 7000D1D   IF, Datum: zaterdag 13 maart, 12:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Sat, 13 Mar 2027 12:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980041"
+    },
+    {
+      "title": "13 mrt 12:30: Gavoc'10 HS 3 - VV-VAT HS 2",
+      "description": "Wedstrijd: 7000H3D   HG, Datum: zaterdag 13 maart, 12:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Sat, 13 Mar 2027 12:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985485"
+    },
+    {
+      "title": "13 mrt 15:45: Gavoc'10 DS 3 - ROWI DS 2",
+      "description": "Wedstrijd: 7000D3E   IF, Datum: zaterdag 13 maart, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 13 Mar 2027 15:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982704"
+    },
+    {
+      "title": "13 mrt 15:45: Gavoc'10 HS 2 - De Burgst Breda HS 4",
+      "description": "Wedstrijd: 7000H1E   HG, Datum: zaterdag 13 maart, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 13 Mar 2027 15:45:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984357"
+    },
+    {
+      "title": "13 mrt 17:30: Gavoc'10 DS 4 - Smash'66 DS 5",
+      "description": "Wedstrijd: 7000D4B   HG, Datum: zaterdag 13 maart, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 13 Mar 2027 17:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983390"
+    },
+    {
+      "title": "13 mrt 17:30: Gavoc'10 HS 1 - Spirit HS 2",
+      "description": "Wedstrijd: 7000HPB   IF, Datum: zaterdag 13 maart, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 13 Mar 2027 17:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047895"
+    },
+    {
+      "title": "16 mrt 20:30: Mytilus HS 1 - Gavoc'10 HS 1",
+      "description": "Wedstrijd: 7000HPB   EI, Datum: dinsdag 16 maart, 20:30, Speellocatie: Omnium, Zwembadweg 1 -5, 4463AB  Goes",
+      "date": "Tue, 16 Mar 2027 20:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047889"
+    },
+    {
+      "title": "17 mrt 19:30: VV-VAT DS 2 - Gavoc'10 DS 4",
+      "description": "Wedstrijd: 7000D4B   FH, Datum: woensdag 17 maart, 19:30, Speellocatie: MFC Kloosterhof, Huijbergseweg 3, 4631GC  Hoogerheide",
+      "date": "Wed, 17 Mar 2027 19:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983312"
+    },
+    {
+      "title": "20 mrt 14:00: Gepidae HS 2 - Gavoc'10 HS 2",
+      "description": "Wedstrijd: 7000H1E   FH, Datum: zaterdag 20 maart, 14:00, Speellocatie: Sportcentrum UVT, Academielaan 5, 5037ET  Tilburg",
+      "date": "Sat, 20 Mar 2027 14:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984279"
+    },
+    {
+      "title": "20 mrt 16:00: Condor DS 1 - Gavoc'10 DS 1",
+      "description": "Wedstrijd: 7000D1D   EI, Datum: zaterdag 20 maart, 16:00, Speellocatie: De Werft, Huygenstraat 73, 5171EP  Kaatsheuvel",
+      "date": "Sat, 20 Mar 2027 16:00:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1979871"
+    },
+    {
+      "title": "20 mrt 18:30: Gepidae HS 3 - Gavoc'10 HS 3",
+      "description": "Wedstrijd: 7000H3D   FH, Datum: zaterdag 20 maart, 18:30, Speellocatie: Sportcentrum UVT, Academielaan 5, 5037ET  Tilburg",
+      "date": "Sat, 20 Mar 2027 18:30:00 +0100",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985429"
+    },
+    {
+      "title": "31 mrt 19:30: Gavoc'10 DS 2 - Sic Pugno DS 1",
+      "description": "Wedstrijd: 7000D2G   ID, Datum: woensdag 31 maart, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 31 Mar 2027 19:30:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981371"
+    },
+    {
+      "title": "3 apr 14:00: Gavoc'10 DS 1 - Groene Ster DS 1",
+      "description": "Wedstrijd: 7000D1D   ID, Datum: zaterdag 3 april, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 03 Apr 2027 14:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980032"
+    },
+    {
+      "title": "3 apr 14:00: Gavoc'10 HS 3 - Mytilus HS 2",
+      "description": "Wedstrijd: 7000H3D   HE, Datum: zaterdag 3 april, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 03 Apr 2027 14:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985477"
+    },
+    {
+      "title": "3 apr 15:45: Gavoc'10 DS 3 - Groene Ster DS 2",
+      "description": "Wedstrijd: 7000D3E   ID, Datum: zaterdag 3 april, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 03 Apr 2027 15:45:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982696"
+    },
+    {
+      "title": "3 apr 15:45: Gavoc'10 HS 2 - Condor HS 2",
+      "description": "Wedstrijd: 7000H1E   HE, Datum: zaterdag 3 april, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 03 Apr 2027 15:45:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984345"
+    },
+    {
+      "title": "3 apr 17:30: Gavoc'10 DS 4 - Move4U DS 6",
+      "description": "Wedstrijd: 7000D4B   HE, Datum: zaterdag 3 april, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 03 Apr 2027 17:30:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983384"
+    },
+    {
+      "title": "3 apr 17:30: Gavoc'10 HS 1 - Spivo HS 1",
+      "description": "Wedstrijd: 7000HPB   ID, Datum: zaterdag 3 april, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 03 Apr 2027 17:30:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047904"
+    },
+    {
+      "title": "10 apr 12:15: Cegelec ZUVO DS 2 - Gavoc'10 DS 3",
+      "description": "Wedstrijd: 7000D3E   CI, Datum: zaterdag 10 april, 12:15, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
+      "date": "Sat, 10 Apr 2027 12:15:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982454"
+    },
+    {
+      "title": "Vervallen: 10 apr 15:00: VOKO HS 5 - Gavoc'10 HS 3",
+      "description": "Vervallen wedstrijd: 7000H3D   DH, Datum: zaterdag 10 april, 15:00, Speellocatie: VOKO-home, Paterserf 16, 4904AR  Oosterhout NB",
+      "date": "Sat, 10 Apr 2027 15:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985357"
+    },
+    {
+      "title": "10 apr 15:00: Next Volley Dordrecht HS 5 - Gavoc'10 HS 1",
+      "description": "Wedstrijd: 7000HPB   CI, Datum: zaterdag 10 april, 15:00, Speellocatie: De Dijk, Sportcomplex Schenkeldijk 10, 3328LE  Dordrecht",
+      "date": "Sat, 10 Apr 2027 15:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047888"
+    },
+    {
+      "title": "10 apr 17:00: Ardito DS 1 - Gavoc'10 DS 2",
+      "description": "Wedstrijd: 7000D2G   CI, Datum: zaterdag 10 april, 17:00, Speellocatie: De Combinatie, Pablo Picassoplein 120, 4382KB  Vlissingen",
+      "date": "Sat, 10 Apr 2027 17:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981122"
+    },
+    {
+      "title": "10 apr 17:30: Spivo DS 5 - Gavoc'10 DS 4",
+      "description": "Wedstrijd: 7000D4B   DH, Datum: zaterdag 10 april, 17:30, Speellocatie: Den Oert, J. Witteveenlaan 1, 3201LX  Spijkenisse",
+      "date": "Sat, 10 Apr 2027 17:30:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983233"
+    },
+    {
+      "title": "10 apr 18:00: Dunamis HS 2 - Gavoc'10 HS 2",
+      "description": "Wedstrijd: 7000H1E   DH, Datum: zaterdag 10 april, 18:00, Speellocatie: De Blaak, Grebbe 65, 5032RR  Tilburg",
+      "date": "Sat, 10 Apr 2027 18:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984189"
+    },
+    {
+      "title": "14 apr 19:30: Gavoc'10 DS 2 - VVS'92 DS 2",
+      "description": "Wedstrijd: 7000D2G   IB, Datum: woensdag 14 april, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "date": "Wed, 14 Apr 2027 19:30:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981361"
+    },
+    {
+      "title": "17 apr 14:00: Gavoc'10 DS 1 - Volley Tilburg DS 6",
+      "description": "Wedstrijd: 7000D1D   IB, Datum: zaterdag 17 april, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 17 Apr 2027 14:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980020"
+    },
+    {
+      "title": "17 apr 14:00: Gavoc'10 HS 3 - Ardito HS 3",
+      "description": "Wedstrijd: 7000H3D   HC, Datum: zaterdag 17 april, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 17 Apr 2027 14:00:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985471"
+    },
+    {
+      "title": "17 apr 15:45: Gavoc'10 DS 3 - AVC '87 DS 2",
+      "description": "Wedstrijd: 7000D3E   IB, Datum: zaterdag 17 april, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 17 Apr 2027 15:45:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982687"
+    },
+    {
+      "title": "17 apr 15:45: Gavoc'10 HS 2 - ODI HS 1",
+      "description": "Wedstrijd: 7000H1E   HC, Datum: zaterdag 17 april, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 17 Apr 2027 15:45:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984337"
+    },
+    {
+      "title": "17 apr 17:30: Gavoc'10 DS 4 - Volley Zuid DS 9",
+      "description": "Wedstrijd: 7000D4B   HA-1, Datum: zaterdag 17 april, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 17 Apr 2027 17:30:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2041603"
+    },
+    {
+      "title": "17 apr 17:30: Gavoc'10 HS 1 - Cegelec ZUVO HS 1",
+      "description": "Wedstrijd: 7000HPB   IB, Datum: zaterdag 17 april, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
+      "date": "Sat, 17 Apr 2027 17:30:00 +0200",
+      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047892"
+    }
+  ]
+}
