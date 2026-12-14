@@ -1,142 +1,6 @@
 {
-  "updated": "07-12-2026 06:57",
+  "updated": "14-12-2026 07:55",
   "matches": [
-    {
-      "date": "2026-12-09",
-      "time": "19:30",
-      "home": "9 dec 19:30: Gavoc'10 DS 2",
-      "away": "Ardito DS 1",
-      "description": "Wedstrijd: 7000D2G   IC, Datum: woensdag 9 december, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1981366"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "14:00",
-      "home": "12 dec 14:00: Gavoc'10 DS 1",
-      "away": "AVC '87 DS 1",
-      "description": "Wedstrijd: 7000D1D   IC, Datum: zaterdag 12 december, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1980026"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "14:00",
-      "home": "Vervallen: 12 dec 14:00: Gavoc'10 HS 3",
-      "away": "VOKO HS 5",
-      "description": "Vervallen wedstrijd: 7000H3D   HD, Datum: zaterdag 12 december, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1985473"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "14:00",
-      "home": "12 dec 14:00: Gavoc'10 XC 1",
-      "away": "Dunamis JC 1",
-      "description": "Wedstrijd: 7000XC2H1 DC, Datum: zaterdag 12 december, 14:00, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1967077"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:45",
-      "home": "12 dec 15:45: Gavoc'10 DS 3",
-      "away": "Cegelec ZUVO DS 2",
-      "description": "Wedstrijd: 7000D3E   IC, Datum: zaterdag 12 december, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1982692"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:45",
-      "home": "12 dec 15:45: Gavoc'10 HS 2",
-      "away": "Dunamis HS 2",
-      "description": "Wedstrijd: 7000H1E   HD, Datum: zaterdag 12 december, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1984341"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:45",
-      "home": "12 dec 15:45: Gavoc'10 JC 1",
-      "away": "Forza Schouwen-Duiveland XC 1",
-      "description": "Wedstrijd: 7000XC4A1 BA, Datum: zaterdag 12 december, 15:45, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1966583"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "17:30",
-      "home": "12 dec 17:30: Gavoc'10 DS 4",
-      "away": "Spivo DS 5",
-      "description": "Wedstrijd: 7000D4B   HD, Datum: zaterdag 12 december, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/1983378"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "17:30",
-      "home": "12 dec 17:30: Gavoc'10 HS 1",
-      "away": "Next Volley Dordrecht HS 5",
-      "description": "Wedstrijd: 7000HPB   IC, Datum: zaterdag 12 december, 17:30, Speellocatie: 't Veerhuis, Veerkensweg 6 A, 4751CS  Oud Gastel",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2047893"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "10:50",
-      "home": "13 dec 10:50: Gavoc'10 L3 2",
-      "away": "De Moriaan Symmachia Roosendaal L3 4",
-      "description": "Wedstrijd: 7000VW32BEEF, Datum: zondag 13 december, 10:50, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103741"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "11:00",
-      "home": "13 dec 11:00: Gavoc'10 L3 2",
-      "away": "Cegelec ZUVO L3 4",
-      "description": "Wedstrijd: 7000VW32BEEC, Datum: zondag 13 december, 11:00, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103742"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "11:10",
-      "home": "13 dec 11:10: Gavoc'10 L3 1",
-      "away": "De Moriaan Symmachia Roosendaal L3 2",
-      "description": "Wedstrijd: 7000VW32CEBE, Datum: zondag 13 december, 11:10, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103755"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "11:50",
-      "home": "13 dec 11:50: Gavoc'10 L3 1",
-      "away": "VAT L3 1",
-      "description": "Wedstrijd: 7000VW32CEBC, Datum: zondag 13 december, 11:50, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103758"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "12:00",
-      "home": "13 dec 12:00: Gavoc'10 L4 1",
-      "away": "Jola Olympus L4 1",
-      "description": "Wedstrijd: 7000VW42AEED, Datum: zondag 13 december, 12:00, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103773"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "12:20",
-      "home": "13 dec 12:20: Gavoc'10 L4 1",
-      "away": "VC 't Aogje L4 1",
-      "description": "Wedstrijd: 7000VW42AEEB, Datum: zondag 13 december, 12:20, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103769"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "14:20",
-      "home": "13 dec 14:20: Gavoc'10 L5 1",
-      "away": "De Burgst Breda L5 3",
-      "description": "Wedstrijd: 7000VW52BECA, Datum: zondag 13 december, 14:20, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103791"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "home": "13 dec 15:00: Gavoc'10 L5 1",
-      "away": "De Moriaan Symmachia Roosendaal L5 6",
-      "description": "Wedstrijd: 7000VW52BECD, Datum: zondag 13 december, 15:00, Speellocatie: Onder de Mast, Onder de Mast 2, 4881AN  Zundert",
-      "link": "https://api.nevobo.nl/permalink/wedstrijd/2103795"
-    },
     {
       "date": "2026-12-19",
       "time": "14:00",
@@ -150,7 +14,7 @@
       "time": "19:30",
       "home": "6 jan 19:30: Gavoc'10 DS 1",
       "away": "Condor DS 1",
-      "description": "Wedstrijd: 7000D1D   IE, Datum: woensdag 6 januari, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "description": "Wedstrijd: 7000D1D   IE, Datum: woensdag 6 januari, 19:30, Speellocatie: De Standaert, Timberwolfstraat 5, 4758AJ  Standdaarbuiten",
       "link": "https://api.nevobo.nl/permalink/wedstrijd/1980037"
     },
     {
@@ -182,7 +46,7 @@
       "time": "19:30",
       "home": "3 feb 19:30: Gavoc'10 DS 3",
       "away": "Mytilus DS 3",
-      "description": "Wedstrijd: 7000D3E   IE, Datum: woensdag 3 februari, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "description": "Wedstrijd: 7000D3E   IE, Datum: woensdag 3 februari, 19:30, Speellocatie: De Standaert, Timberwolfstraat 5, 4758AJ  Standdaarbuiten",
       "link": "https://api.nevobo.nl/permalink/wedstrijd/1982700"
     },
     {
@@ -190,7 +54,7 @@
       "time": "19:30",
       "home": "10 feb 19:30: Gavoc'10 DS 2",
       "away": "De Moriaan Symmachia Roosendaal DS 4",
-      "description": "Wedstrijd: 7000D2G   IH, Datum: woensdag 10 februari, 19:30, Speellocatie: De parel, Prinses Margrietstraat 15, 4793CB  Fijnaart",
+      "description": "Wedstrijd: 7000D2G   IH, Datum: woensdag 10 februari, 19:30, Speellocatie: De Standaert, Timberwolfstraat 5, 4758AJ  Standdaarbuiten",
       "link": "https://api.nevobo.nl/permalink/wedstrijd/1981393"
     },
     {
